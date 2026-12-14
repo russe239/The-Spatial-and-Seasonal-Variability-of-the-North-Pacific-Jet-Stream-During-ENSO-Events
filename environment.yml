@@ -1,0 +1,16 @@
+name: enso3.4-jet-stream-analysis
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - xarray
+  - matplotlib
+  - scipy
+  - netcdf4
+  - jupyterlab
+  - ipykernel
+  - pytest
