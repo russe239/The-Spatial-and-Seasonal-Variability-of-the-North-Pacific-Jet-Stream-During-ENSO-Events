@@ -1,0 +1,2 @@
+# The-Spatial-and-Seasonal-Variability-of-the-North-Pacific-Jet-Stream-During-ENSO-Events
+Research Project investigating the spatial and seasonal variability of the North Pacific Jet Stream during ENSO events. This repository contains Python scripts, data processing methods, graphical visualizations, and statistical analyses examining the influence of El Niño and La Niña on jet stream latitude and intensity.
