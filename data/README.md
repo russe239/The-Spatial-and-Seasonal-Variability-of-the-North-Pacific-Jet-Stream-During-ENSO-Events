@@ -23,7 +23,6 @@ Prior to analysis, temporal coordinates were standardized into a common datetime
 ### Data Access
 
 - NOAA PSL: https://psl.noaa.gov/
-- NOAA ENSO Data Resources: https://psl.noaa.gov/enso/data.html
 
 Upon landing on the PSL page, navigate to the three bars at the top right of the page and select "Data" from the drop down, then "All" from that drop down. On this page under "Weather and Climate" choose "Atmospheric/Ocean Monthly Timeseries". Then you can navigate to the Niño 3.4 SST Index from HadISST1.1 and download it in a variety of file types. This analysis uses a CSV.
 
