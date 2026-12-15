@@ -3,9 +3,6 @@ The Spatial and Seasonal Variability of the North Pacific
 Jet Stream During ENSO Events
 
 Author: Kate Russell
-Institution: Purdue University
-Course: EAPS 507
-Semester: Fall 2026
 
 This module contains reusable functions for ENSO classification,
 meteorological season assignment, and the calculation of North
