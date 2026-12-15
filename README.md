@@ -121,3 +121,7 @@ This analysis utilizes monthly reanalysis data and geographically averaged jet s
 - Kalnay, E., et al. (1996). The NCEP/NCAR 40-Year
   Reanalysis Project. Bulletin of the American
   Meteorological Society, 77(3), 437–471.
+
+## AI Disclosure
+
+Generative AI (ChatGPT, OpenAI) was used as a coding/troubleshooting and organizational aid throughout this project. AI assistance was primarily used to help assist, modify, debug, and document Python code for data preprocessing, analysis, visualization, and unit testing. AI was also used to assist with GitHub repository organization, Markdown formatting, and grammatical revisions. Example prompts included “Can you explain what this piece of code is doing?”, “Can you take this rough code and add descriptive "print" labels to it so the output is clear?”, and “Does my repository structure meet the requirements of the assignment?” The development of the research question, selection of datasets, methodological decisions, interpretation of scientific figures, evaluation of the physical reasonableness of the results, and development of scientific conclusions were conducted by myself.
