@@ -18,7 +18,7 @@ This dataset is used to classify monthly observations into El Niño, La Niña, a
 
 ### Preprocessing
 
-Prior to analysis, temporal coordinates were standardized into a common datetime format, and missing SST anomaly values, denoted by -99.99, were replaced with NaN to prevent erroneous values from influencing subsequent calculations. A centered three-month running mean was then applied to the SST anomalies to minimize short-term fluctuations and better characterize persistent ENSO conditions. The dataset was subsequently restricted to the designated study period of January 1980 through December 2025, and monthly observations were classified as El Niño, La Niña, or ENSO-neutral.
+Prior to analysis, temporal coordinates were standardized into a common datetime format, and missing SST anomaly values, denoted by -99.99, were replaced with NaN to prevent erroneous values from influencing subsequent calculations. A centered 3-month running mean was then applied to the SST anomalies to minimize short-term fluctuations and better characterize persistent ENSO conditions. The dataset was subsequently restricted to the designated study period of January 1980 through December 2025, and monthly observations were classified as El Niño, La Niña, or ENSO-neutral.
 
 ### Data Access
 
