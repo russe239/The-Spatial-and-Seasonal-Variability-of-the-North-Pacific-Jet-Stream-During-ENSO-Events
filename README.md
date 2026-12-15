@@ -35,6 +35,8 @@ Additional dataset information and download instructions are provided in data/RE
 Two datasets were obtained from NOAA’s Physical Sciences Laboratory, cleaned, and subsetted to the designated study period of January 1980 through December 2025, with the zonal wind data additionally subsetted to the North Pacific study region. Monthly observations were then classified by meteorological season and ENSO phase using a centered three-month running mean of Niño 3.4 SST anomalies and thresholds of ±0.5°C. The latitude and intensity of the North Pacific jet stream were determined by identifying the maximum 200-hPa zonal wind velocity and its corresponding latitude at each longitude before averaging across all longitudes. Seasonal averages, spatial composites, and deviations from ENSO-neutral conditions were subsequently evaluated to identify relationships between ENSO and jet stream variability.
 
 ## Repository Structure
+
+```text
 The-Spatial-and-Seasonal-Variability-of-the-North-Pacific-Jet-Stream-During-ENSO-Events/
 │
 ├── data/
@@ -59,6 +61,7 @@ The-Spatial-and-Seasonal-Variability-of-the-North-Pacific-Jet-Stream-During-ENSO
 ├── .gitignore
 ├── README.md
 └── environment.yml
+```
 
 ### Directory and File Descriptions
 
